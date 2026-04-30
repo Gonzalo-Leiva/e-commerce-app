@@ -9,7 +9,20 @@ Requerimientos:
     El sistema debe proteger los endpoint a traves de metodos de autenticacion, por lo tanto debe autenticar usuarios.
 
 
+USER:
+    id: int
+    mail: str
+    name: str
+    rol: str 
+    password: str(hashed)
 
 
-    
+
+REGISTRO DE USUARIOS:
+
+POST user/register
+
+{name,
+email,
+password}
      
